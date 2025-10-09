@@ -16,7 +16,7 @@ Manual: https://github.com/sikaxn/FRC-Custom-CAN-Sensor/wiki/800.-IronMaple-ESP3
 
 Design file: https://oshwlab.com/sikaxn/seal-v2-dev-board
 
-Factory test code: https://studenttechsupport.com/customcanespfw/factory/
+Factory test firmware (online flasher): https://studenttechsupport.com/customcanespfw/factory/
 
 
 
