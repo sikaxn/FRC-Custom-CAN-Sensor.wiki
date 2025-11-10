@@ -4,7 +4,7 @@ This guide will help you create your first FRC CAN device.
 
 This document is meant for roboRIO CAN 2.0 Bus running in 1Mbps. 
 
-It is recommended that you also check out the actual code in this repository to assist your understanding.
+It is recommended that you also check out the actual code in this repository to assist your understanding. All example code are done in C++ for Arduino IDE (ESP32) and Java for roboRIO. In addition, most test script are done in Python. 
 
 ## IronMaple ESP32‐FRC‐devkit sponsored by JLCPCB
 
